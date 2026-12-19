@@ -605,6 +605,14 @@ belongs in a milestone instead). Columns: `date`, `kind` (`added`,
 `coming_up`), `record_id` (optional, links the row to a record page),
 `summary`, `text`, `source`, `event_date` and `public_text`.
 
+The log starts at launch. Every row from the closed beta (2026-09-12 to
+2026-10-27) is archived, unchanged and with the same columns, in
+`data/changelog-beta.csv`, with its batches in `data/changelog_batches-beta.csv`
+and `data/changelog_batch_rows-beta.csv`. The archive is frozen (its checksums
+are in `src/check_changelog_append_only.py`) and published as it is, without
+`text`, in the public repository and as `api/v1/changes-beta.json`. No page,
+feed, count or digest reads it.
+
 `summary` is one complete, plain-language sentence, at most 140 characters,
 derived strictly from the row's own `text` -- no new facts, no new claims,
 and no more certainty than `text` itself supports. It must not start with a
