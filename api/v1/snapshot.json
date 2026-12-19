@@ -1,39 +1,39 @@
 {
  "snapshot_version": "0",
  "api_version": "0",
- "date": "2026-10-28",
- "commit": "a3abd88c9e5810ed74c799f53e7eb538ce9072cd",
+ "date": "2026-12-19",
+ "commit": "6ffbe797954fa5bafda0b8a17cd5ebb4db46a07d",
  "tree": "clean",
- "records_sha256": "96d92854a0975789220bd9a0ad89e85ec8a43a701f858d2228d804b179240a9a",
- "llms_sha256": "5b1af801e7e36aa4ad8b8ebec755d9b7fd260beae033b6489d2d0c99f9381ac9",
+ "records_sha256": "de6cafe296ecc10a525e35294f3edcdfc1ea756ef942622c8ef8cd151483c6dd",
+ "llms_sha256": "07d3768ff100dbedcfa59ce45050f7baaad974447f2c630d7dad7d540f69aec6",
  "record_count": 187,
  "files": {
   "api/v1/records.json": {
-   "sha256": "96d92854a0975789220bd9a0ad89e85ec8a43a701f858d2228d804b179240a9a",
+   "sha256": "de6cafe296ecc10a525e35294f3edcdfc1ea756ef942622c8ef8cd151483c6dd",
    "bytes": 7926037
   },
   "api/v1/sites.json": {
-   "sha256": "4e2c61225e04287fecf9eebda536c1937ca80a85a72b0f702a2dc7b3d820da0f",
+   "sha256": "7bbf0eb6dd8006883421eff5a9b175438a9c55adb36d9e13547c13f7b62ad1cb",
    "bytes": 71134
   },
   "api/v1/milestones.json": {
-   "sha256": "f458b5a288204bc78a79dddd69402b26d9d3f64f3a698802d862242f06c312a4",
+   "sha256": "f0e7e5a1e40bd8ddce53c91b9b71daa7de8aa40e4e0c442689dd529d6eb0f822",
    "bytes": 2009172
   },
   "api/v1/changes.json": {
-   "sha256": "a92fb14501843a4f6de3a7acc094ddda585e538195707cc5c15dbe2fb10f767d",
+   "sha256": "aa6f1b20665f9dd30ae87aa2fa171e36cc908ddd45adc2639d9bc279e49de57d",
    "bytes": 2782453
   },
   "api/v1/feed.xml": {
-   "sha256": "5638f06ea522847b09569c49829aebdd1545165650c1480b1be4a84d42007a86",
+   "sha256": "9f3bef1dd9d8a55042df85db1a756e86bb58ba1d7b54a2f6385e2aca99ad6347",
    "bytes": 128518
   },
   "api/v1/pierandpoint.sqlite": {
-   "sha256": "5d5dc8f01ed88cbb0b550214fb75d06316d7b189af069005cd3f74f2245287fc",
+   "sha256": "5be654ea2bdd1bb0c28d6ece150458389c093f2635c680643b2493a17ce41f79",
    "bytes": 4620288
   },
   "llms.txt": {
-   "sha256": "5b1af801e7e36aa4ad8b8ebec755d9b7fd260beae033b6489d2d0c99f9381ac9",
+   "sha256": "07d3768ff100dbedcfa59ce45050f7baaad974447f2c630d7dad7d540f69aec6",
    "bytes": 47162
   }
  },
@@ -45,6 +45,15 @@
  "note": "commit is git HEAD when this build ran, in the private pipeline repository; it is not itself published. records_sha256 and llms_sha256 are the hashes pierandpoint/record's attest workflow signs on publish; reproduce them by rebuilding this commit with PP_TODAY=date.",
  "signature": null,
  "recent_publishes": [
+  {
+   "date": "2026-10-28",
+   "commit": "78a9c40c80874651e3483f819203e3e1e531009a",
+   "tree": "2a94081f377e430200cffe7ce3659a1c1ea58332",
+   "records_sha256": "96d92854a0975789220bd9a0ad89e85ec8a43a701f858d2228d804b179240a9a",
+   "llms_sha256": "5b1af801e7e36aa4ad8b8ebec755d9b7fd260beae033b6489d2d0c99f9381ac9",
+   "records": "187",
+   "bundle": "https://github.com/pierandpoint/record/blob/main/attestations/2026-10-28-78a9c40.sigstore.json"
+  },
   {
    "date": "2026-10-28",
    "commit": "41238ff64f8adbac46232d1a3ec6a67c084b63de",
@@ -80,15 +89,6 @@
    "llms_sha256": "e5dbe826f13e325179da88d91eba53e874fd39ea5ff6f9ae279f6bc337e8febd",
    "records": "186",
    "bundle": "https://github.com/pierandpoint/record/blob/main/attestations/2026-10-25-29b0c43.sigstore.json"
-  },
-  {
-   "date": "2026-10-25",
-   "commit": "57ee54b85ba360162181e3fbef9ae42a20af73a4",
-   "tree": "e255437dea7071f7ba162f18c2177c00d4d138fb",
-   "records_sha256": "3210568f5ef5041aa4c83ccb988a2e97aba173ee820f0b1c1688f8641184ccf0",
-   "llms_sha256": "e5dbe826f13e325179da88d91eba53e874fd39ea5ff6f9ae279f6bc337e8febd",
-   "records": "186",
-   "bundle": "https://github.com/pierandpoint/record/blob/main/attestations/2026-10-25-57ee54b.sigstore.json"
   }
  ],
  "recent_publishes_status": "ok"
